@@ -1,0 +1,108 @@
+{
+  "title": "净场对照证据包（送刊）",
+  "rule": "必须同时具备：确能看见旧画面残留的末期真实实拍 + 其后已无残留的真实实拍；任一缺失或无法核验则本证明留空。本次两张均已核验，对照成立。",
+  "generatedAt": "2026-12-10T19:39:05.149Z",
+  "run": {
+    "runManifest": "../run-manifest.json",
+    "browser": {
+      "protocolVersion": "1.3",
+      "product": "Chrome/156.0.8078.129",
+      "revision": "@1a2e4e6fe632976b81792a677a258fff32de7c05",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+      "jsVersion": "15.6.75.95"
+    },
+    "driver": "../drive-audit.mjs",
+    "startedAt": "2026-12-10T19:15:56.970Z",
+    "finishedAt": "2026-12-10T19:16:01.832Z"
+  },
+  "pair": [
+    {
+      "role": "late-residue",
+      "order": 1,
+      "selectedFile": "clean-field-01-late-residue-D02.png",
+      "originalSource": "../direct/02-residue-800.png",
+      "sha256": "250639e1755afe21bd672777bc346336c8975349ee7693abe4e53f7b45660f50",
+      "bytes": 248769,
+      "width": 1300,
+      "height": 900,
+      "capturedAt": "2026-12-10T19:15:59.162Z",
+      "capture": "CDP Page.captureScreenshot {format:png, fromSurface:true, captureBeyondViewport:false}",
+      "exposureClock": {
+        "pagePerfBefore": 1620.699999988079,
+        "pagePerfAfter": 1794.5,
+        "spanMs": 173.8,
+        "oldStageLocalBeforeMs": 933.31,
+        "oldStageLocalAfterMs": 1100.01,
+        "statusBefore": "pending",
+        "statusAfter": "pending"
+      },
+      "residueVerification": {
+        "visual": "2x 舞台 ROI 放大图中可见旧展墙九宫格的大号图稿卡（编号 02/03/04/06/07/08、波浪曲线与卡框）以淡色叠印在新目录列表之上",
+        "roi": {
+          "left": 70,
+          "top": 346,
+          "width": 1160,
+          "height": 459
+        },
+        "roiGrayMadVsCleanD04": 5.185,
+        "roiRmseVsCleanD04": 6.859,
+        "maxAbsDelta": 182,
+        "pctPixelsGe10": 3.99,
+        "amplifiedDiffMap": "../roi/diff-D02-res800-vs-D04-clean-amp6.png",
+        "roiZoom2x": "../roi/D02-res800-roi-2x.png"
+      },
+      "timingInterpretation": "CDP 调用前后旧画面(folio-stage/old, proof-out)动画钟读数 933.31→1100.01ms；同次报单帧采样给出旧画面零穿越区间 local 1016.71–1033.31ms（f74 o=0.024 → f75 o=0）。本图像素含完整旧墙网格残留，故抓取瞬间必在旧画面淡尽之前，可将该实拍的观察时刻框定在动画钟约 933–1033ms 区间（约 recipe 1120ms 的 83%–92%），不指定单一精确时点。"
+    },
+    {
+      "role": "clean-after",
+      "order": 2,
+      "selectedFile": "clean-field-02-clean-D04.png",
+      "originalSource": "../direct/04-clean-final-after-done.png",
+      "sha256": "01025cf465934ab7e7eeb01c077401f488067ed346b7da49af9e86ba3457741b",
+      "bytes": 69959,
+      "width": 1300,
+      "height": 900,
+      "capturedAt": "2026-12-10T19:15:59.756Z",
+      "capture": "CDP Page.captureScreenshot {format:png, fromSurface:true, captureBeyondViewport:false}",
+      "exposureClock": {
+        "pagePerfBefore": 2358.199999988079,
+        "pagePerfAfter": 2391.5,
+        "spanMs": 33.3,
+        "oldStageLocalBeforeMs": null,
+        "oldStageLocalAfterMs": null,
+        "statusBefore": "done",
+        "statusAfter": "done"
+      },
+      "cleanVerification": {
+        "visual": "全图与舞台 ROI 均为抵达后的干净目录列表，无任何旧展墙网格/图稿残影；VT 动画列表为空，run-message status=done（在驱动观察到 done 后再等待 400ms 拍摄）",
+        "roiPixelIdenticalTo": [
+          {
+            "file": "../media/271691fa842abbcb5b67982efad4ca530e4a1605f4e48812c0b853cc6b558251.png",
+            "label": "同次 A 换场应用自带 after 曝光（= direct/03 同摘要）",
+            "roiMad": 0
+          },
+          {
+            "file": "../direct/03-residue-930.png",
+            "label": "direct/03（文件名误标 residue，实际捕获于结束后净场）",
+            "roiMad": 0
+          },
+          {
+            "file": "../media/62132917f0689dc6ee46fedf6e33918d6414785448dfb4dfb68662087791787e.png",
+            "label": "下一次截断场景 B 的应用 before 曝光（干净目录）",
+            "roiMad": 0
+          }
+        ],
+        "roiGrayMadVsD02": 5.185
+      }
+    }
+  ],
+  "whyNotOtherShots": [
+    "direct/01-residue-680.png（sha 9916a85b…）残留更强（ROI MAD 34.67），但其曝光钟窗为 local 700.01–916.61ms（约 62%–82%），早于旧画面末次正值区间，故作为主报告中的强残留佐证，不作为送刊“末期”对的第一张。",
+    "应用 A-middle（561fe702…，曝光窗报单时钟 at 786.1–1024.9，映射 local 约 465–703）同为强双曝残留，作为过程佐证。",
+    "direct/03-residue-930.png 虽按阈值命名为 residue-930，但 CDP 抓取延迟使实际画面落在换场结束后，与应用 after 字节级相同（sha 271691fa…），客观核验为净场，因此不选为残留图；这正说明按内容与时钟双重核验、而非按文件名选图。"
+  ],
+  "environmentCaveats": [
+    "容器内无 CJK 字体（仅 Liberation 系列），截图中中文界面文字呈 tofu 方框；不影响舞台内图稿/网格等图像证据与透明度数据。",
+    "CDP 实拍调用存在 33–203ms 的曝光窗口，所有时点均按区间报告；README 亦声明计时与截图开销随机器变化，真实遮挡与插值以截图和 Chromium 合成状态为准。"
+  ]
+}

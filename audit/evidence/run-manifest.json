@@ -1,0 +1,386 @@
+{
+  "startedAt": "2026-12-10T19:15:56.970Z",
+  "chromiumPath": "/usr/local/bin/solocoder-chromium",
+  "scenarios": [
+    {
+      "name": "wash-full",
+      "direction": {
+        "from": "wall",
+        "to": "index"
+      },
+      "click": {
+        "target": "index",
+        "clickPerf": 357.39999997615814,
+        "disabled": false
+      },
+      "fired": [
+        "residue-680",
+        "residue-800",
+        "residue-930"
+      ],
+      "endState": {
+        "now": 1951.5,
+        "anims": [],
+        "oldStage": null,
+        "status": "done",
+        "message": "换场完成 · 展墙 → 目录"
+      },
+      "result": {
+        "done": true,
+        "state": {
+          "now": 1953.8,
+          "anims": [],
+          "oldStage": null,
+          "status": "done",
+          "message": "换场完成 · 展墙 → 目录"
+        }
+      }
+    },
+    {
+      "name": "wash-cut",
+      "direction": {
+        "from": "index",
+        "to": "wall"
+      },
+      "click": {
+        "target": "wall",
+        "clickPerf": 2397.2999999523163,
+        "disabled": false
+      },
+      "skipThresholdLocal": 300,
+      "skipped": true,
+      "skip": {
+        "clickPerf": 2843.599999964237,
+        "disabledBefore": false,
+        "vtImmediately": {
+          "now": 2843.9,
+          "anims": [],
+          "oldStage": null,
+          "status": "pending",
+          "message": "结束动画，等待抵达截图。"
+        }
+      },
+      "endState": {
+        "now": 3074.7,
+        "anims": [],
+        "oldStage": null,
+        "status": "done",
+        "message": "换场完成 · 目录 → 展墙"
+      },
+      "result": {
+        "done": true,
+        "state": {
+          "now": 3076.1,
+          "anims": [],
+          "oldStage": null,
+          "status": "done",
+          "message": "换场完成 · 目录 → 展墙"
+        }
+      }
+    }
+  ],
+  "directShots": [
+    {
+      "seq": "01",
+      "label": "residue-680",
+      "file": "/workspace/audit/evidence/direct/01-residue-680.png",
+      "digest": "9916a85b28116da2b63bde4439487ee017c156bac591c74a95cbe5e1f6904a72",
+      "bytes": 451441,
+      "width": 1300,
+      "height": 900,
+      "capturedAt": "2026-12-10T19:15:58.966Z",
+      "pagePerfBefore": 1396,
+      "pagePerfAfter": 1599,
+      "oldStageLocalBefore": 700.01,
+      "oldStageLocalAfter": 916.61,
+      "oldArtAnimBefore": {
+        "pseudo": "::view-transition-old(folio-art)",
+        "name": "plate-out",
+        "localTime": 700.01,
+        "duration": 1120,
+        "state": "running",
+        "startTime": 679.7910000314005
+      },
+      "oldArtAnimAfter": {
+        "pseudo": "::view-transition-old(folio-art)",
+        "name": "plate-out",
+        "localTime": 916.61,
+        "duration": 1120,
+        "state": "running",
+        "startTime": 679.7910000314005
+      },
+      "statusBefore": "pending",
+      "statusAfter": "pending",
+      "scenario": "A",
+      "triggerLocal": 680
+    },
+    {
+      "seq": "02",
+      "label": "residue-800",
+      "file": "/workspace/audit/evidence/direct/02-residue-800.png",
+      "digest": "250639e1755afe21bd672777bc346336c8975349ee7693abe4e53f7b45660f50",
+      "bytes": 248769,
+      "width": 1300,
+      "height": 900,
+      "capturedAt": "2026-12-10T19:15:59.162Z",
+      "pagePerfBefore": 1620.699999988079,
+      "pagePerfAfter": 1794.5,
+      "oldStageLocalBefore": 933.31,
+      "oldStageLocalAfter": 1100.01,
+      "oldArtAnimBefore": {
+        "pseudo": "::view-transition-old(folio-art)",
+        "name": "plate-out",
+        "localTime": 933.31,
+        "duration": 1120,
+        "state": "running",
+        "startTime": 679.7910000314005
+      },
+      "oldArtAnimAfter": {
+        "pseudo": "::view-transition-old(folio-art)",
+        "name": "plate-out",
+        "localTime": 1100.01,
+        "duration": 1120,
+        "state": "running",
+        "startTime": 679.7910000314005
+      },
+      "statusBefore": "pending",
+      "statusAfter": "pending",
+      "scenario": "A",
+      "triggerLocal": 800
+    },
+    {
+      "seq": "03",
+      "label": "residue-930",
+      "file": "/workspace/audit/evidence/direct/03-residue-930.png",
+      "digest": "271691fa842abbcb5b67982efad4ca530e4a1605f4e48812c0b853cc6b558251",
+      "bytes": 69847,
+      "width": 1300,
+      "height": 900,
+      "capturedAt": "2026-12-10T19:15:59.245Z",
+      "pagePerfBefore": 1802.7999999523163,
+      "pagePerfAfter": 1877.0999999642372,
+      "oldStageLocalBefore": 1116.61,
+      "oldStageLocalAfter": null,
+      "oldArtAnimBefore": {
+        "pseudo": "::view-transition-old(folio-art)",
+        "name": "plate-out",
+        "localTime": 1116.61,
+        "duration": 1120,
+        "state": "running",
+        "startTime": 679.7910000314005
+      },
+      "oldArtAnimAfter": null,
+      "statusBefore": "pending",
+      "statusAfter": "pending",
+      "scenario": "A",
+      "triggerLocal": 930
+    },
+    {
+      "seq": "04",
+      "label": "clean-final-after-done",
+      "file": "/workspace/audit/evidence/direct/04-clean-final-after-done.png",
+      "digest": "01025cf465934ab7e7eeb01c077401f488067ed346b7da49af9e86ba3457741b",
+      "bytes": 69959,
+      "width": 1300,
+      "height": 900,
+      "capturedAt": "2026-12-10T19:15:59.756Z",
+      "pagePerfBefore": 2358.199999988079,
+      "pagePerfAfter": 2391.5,
+      "oldStageLocalBefore": null,
+      "oldStageLocalAfter": null,
+      "oldArtAnimBefore": null,
+      "oldArtAnimAfter": null,
+      "statusBefore": "done",
+      "statusAfter": "done",
+      "scenario": "A",
+      "purpose": "run-completed clean surface"
+    },
+    {
+      "seq": "05",
+      "label": "cut-at-skip",
+      "file": "/workspace/audit/evidence/direct/05-cut-at-skip.png",
+      "digest": "3c470c6506b278f6d5a8f761fbd3586124f6a6ae7295d06c45b9c902edb6c99d",
+      "bytes": 625435,
+      "width": 1300,
+      "height": 900,
+      "capturedAt": "2026-12-10T19:16:00.420Z",
+      "pagePerfBefore": 2845.2999999523163,
+      "pagePerfAfter": 3020.599999964237,
+      "oldStageLocalBefore": null,
+      "oldStageLocalAfter": null,
+      "oldArtAnimBefore": null,
+      "oldArtAnimAfter": null,
+      "statusBefore": "pending",
+      "statusAfter": "pending",
+      "scenario": "B",
+      "kind": "skip-moment"
+    },
+    {
+      "seq": "06",
+      "label": "cut-final",
+      "file": "/workspace/audit/evidence/direct/06-cut-final.png",
+      "digest": "ebc19c7a878a01b108ab9024cb8918c9fedb9701fd63c252989c9434c78d516a",
+      "bytes": 625643,
+      "width": 1300,
+      "height": 900,
+      "capturedAt": "2026-12-10T19:16:00.962Z",
+      "pagePerfBefore": 3477.899999976158,
+      "pagePerfAfter": 3597.399999976158,
+      "oldStageLocalBefore": null,
+      "oldStageLocalAfter": null,
+      "oldArtAnimBefore": null,
+      "oldArtAnimAfter": null,
+      "statusBefore": "done",
+      "statusAfter": "done",
+      "scenario": "B",
+      "purpose": "post-skip final surface"
+    }
+  ],
+  "folioFiles": [
+    {
+      "filename": "folio-wash-full.html",
+      "bytes": 1169607,
+      "takeId": "6e590e72-53e6-43fe-bb0d-13697a91aadb"
+    },
+    {
+      "filename": "folio-wash-cut.html",
+      "bytes": 692189,
+      "takeId": "00caf4b4-1bd5-4736-8d35-e14fcbe0cc13"
+    }
+  ],
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/156.0.8078.129",
+    "revision": "@1a2e4e6fe632976b81792a677a258fff32de7c05",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "jsVersion": "15.6.75.95"
+  },
+  "settingsBefore": {
+    "recipeValue": "wash",
+    "recipeNote": "长退场叠在抵达版面上，便于检视两层的干扰。",
+    "sharedChecked": true,
+    "plate": "breakwater",
+    "currentView": "wall"
+  },
+  "takes": [
+    {
+      "id": "00caf4b4-1bd5-4736-8d35-e14fcbe0cc13",
+      "direction": {
+        "from": "index",
+        "to": "wall"
+      },
+      "recipe": "wash",
+      "plate": "breakwater",
+      "ended": "finished",
+      "mode": "native",
+      "frames": 40,
+      "playFrames": 20,
+      "events": [
+        {
+          "phase": "update",
+          "at": 102.2
+        },
+        {
+          "phase": "committed",
+          "at": 110.3
+        },
+        {
+          "phase": "ready",
+          "at": 110.3
+        },
+        {
+          "phase": "finished",
+          "at": 447.1
+        }
+      ],
+      "images": {
+        "before": {
+          "digest": "62132917f0689dc6ee46fedf6e33918d6414785448dfb4dfb68662087791787e",
+          "bytes": 69968,
+          "width": 1300,
+          "height": 900,
+          "at": 33,
+          "observedThrough": 96.7,
+          "error": null
+        },
+        "after": {
+          "digest": "3c470c6506b278f6d5a8f761fbd3586124f6a6ae7295d06c45b9c902edb6c99d",
+          "bytes": 625435,
+          "width": 1300,
+          "height": 900,
+          "at": 466.3,
+          "observedThrough": 660.9,
+          "error": null
+        }
+      }
+    },
+    {
+      "id": "6e590e72-53e6-43fe-bb0d-13697a91aadb",
+      "direction": {
+        "from": "wall",
+        "to": "index"
+      },
+      "recipe": "wash",
+      "plate": "breakwater",
+      "ended": "finished",
+      "mode": "native",
+      "frames": 87,
+      "playFrames": 64,
+      "events": [
+        {
+          "phase": "update",
+          "at": 293.9
+        },
+        {
+          "phase": "committed",
+          "at": 313.3
+        },
+        {
+          "phase": "ready",
+          "at": 313.4
+        },
+        {
+          "phase": "finished",
+          "at": 1456.5
+        }
+      ],
+      "images": {
+        "before": {
+          "digest": "771c4667230ceeec07e245379338822081b4b77605061ac75ca6926a1cac2ceb",
+          "bytes": 625556,
+          "width": 1300,
+          "height": 900,
+          "at": 39.8,
+          "observedThrough": 274.4,
+          "error": null
+        },
+        "middle": {
+          "digest": "561fe702cf1dc1fc48f882b159f4d83c8e6274aec8b382bc70c12fcf977bbd79",
+          "bytes": 460114,
+          "width": 1300,
+          "height": 900,
+          "at": 786.1,
+          "observedThrough": 1024.9,
+          "error": null
+        },
+        "after": {
+          "digest": "271691fa842abbcb5b67982efad4ca530e4a1605f4e48812c0b853cc6b558251",
+          "bytes": 69847,
+          "width": 1300,
+          "height": 900,
+          "at": 1489,
+          "observedThrough": 1554,
+          "error": null
+        }
+      }
+    }
+  ],
+  "serverMedia": [
+    "271691fa842abbcb5b67982efad4ca530e4a1605f4e48812c0b853cc6b558251.png",
+    "3c470c6506b278f6d5a8f761fbd3586124f6a6ae7295d06c45b9c902edb6c99d.png",
+    "561fe702cf1dc1fc48f882b159f4d83c8e6274aec8b382bc70c12fcf977bbd79.png",
+    "62132917f0689dc6ee46fedf6e33918d6414785448dfb4dfb68662087791787e.png",
+    "771c4667230ceeec07e245379338822081b4b77605061ac75ca6926a1cac2ceb.png"
+  ],
+  "finishedAt": "2026-12-10T19:16:01.832Z"
+}

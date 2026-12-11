@@ -1,0 +1,14 @@
+DIFF D01-res680       vs D04-clean        MAD   34.67 RMSE  45.786 max 182 pct>=10 61.61% pct>=20 58.06%
+DIFF D02-res800       vs D04-clean        MAD   5.185 RMSE   6.859 max 182 pct>=10 3.99% pct>=20 0.29%
+DIFF D03-res930       vs D04-clean        MAD       0 RMSE       0 max   0 pct>=10 0% pct>=20 0%
+DIFF A-middle-app     vs D04-clean        MAD  40.096 RMSE  52.987 max 182 pct>=10 62.59% pct>=20 60.71%
+DIFF A-after-app      vs D04-clean        MAD       0 RMSE       0 max   0 pct>=10 0% pct>=20 0%
+DIFF D04-clean        vs B-before-index   MAD       0 RMSE       0 max   0 pct>=10 0% pct>=20 0%
+DIFF D01-res680       vs A-before-wall    MAD  60.562 RMSE   77.62 max 185 pct>=10 66.85% pct>=20 64%
+DIFF D02-res800       vs A-before-wall    MAD  89.353 RMSE 112.983 max 200 pct>=10 66.84% pct>=20 65.6%
+DIFF D05-cut-skip     vs B-after-wall     MAD       0 RMSE       0 max   0 pct>=10 0% pct>=20 0%
+DIFF D06-cut-final    vs B-after-wall     MAD       0 RMSE       0 max   0 pct>=10 0% pct>=20 0%
+DIFF B-before-index   vs D04-clean        MAD       0 RMSE       0 max   0 pct>=10 0% pct>=20 0%
+strip written /workspace/audit/evidence/roi/clean-field-candidate-D02-D04.png
+strip written /workspace/audit/evidence/roi/clean-field-candidate-D01-D04.png
+image-verify.json written

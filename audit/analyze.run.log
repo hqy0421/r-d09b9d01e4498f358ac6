@@ -1,0 +1,224 @@
+IMG A-before(app) 771c4667230c 625556 1300x900 mean 195.92 std 74.315
+IMG A-middle(app) 561fe702cf1d 460114 1300x900 mean 224.323 std 32.244
+IMG A-after(app) 271691fa842a 69847 1300x900 mean 238.261 std 30.118
+IMG A-direct-01-res680 9916a85b2811 451441 1300x900 mean 224.238 std 32.931
+IMG A-direct-02-res800 250639e1755a 248769 1300x900 mean 236.925 std 27.977
+IMG A-direct-03-res930 271691fa842a 69847 1300x900 mean 238.261 std 30.118
+IMG A-direct-04-cleanDone 01025cf46593 69959 1300x900 mean 238.262 std 30.118
+IMG B-before(app) 62132917f068 69968 1300x900 mean 238.261 std 30.118
+IMG B-after(app) 3c470c6506b2 625435 1300x900 mean 195.916 std 74.313
+IMG B-direct-05-skip 3c470c6506b2 625435 1300x900 mean 195.916 std 74.313
+IMG B-direct-06-final ebc19c7a878a 625643 1300x900 mean 195.921 std 74.315
+
+KEY DIFFS (gray MAD 0-255):
+  15.61 A-direct-01-res680 ~ A-after(app)
+  2.258 A-direct-02-res800 ~ A-after(app)
+  17.926 A-middle(app) ~ A-after(app)
+  0 A-direct-03-res930 ~ A-after(app)
+  0.01 A-direct-04-cleanDone ~ A-after(app)
+  27.941 A-direct-01-res680 ~ A-before(app)
+  40.835 A-direct-02-res800 ~ A-before(app)
+  26.954 A-middle(app) ~ A-before(app)
+  0 B-direct-05-skip ~ B-after(app)
+  0.019 B-direct-06-final ~ B-after(app)
+  42.728 B-before(app) ~ B-after(app)
+contact sheet written /workspace/audit/evidence/contact-A.png 1240x1852
+contact sheet written /workspace/audit/evidence/contact-B.png 1240x926
+
+analysis.json written
+
+=== A 旧图稿 folio-art/old ===
+first {"index":18,"at":321.6,"opacity":1} last {"index":81,"at":1454.9,"opacity":0}
+crossing {"lastPositive":{"index":45,"at":838.3,"phase":"play","opacity":0.022},"firstZero":{"index":46,"at":854.9,"phase":"play","opacity":0}}
+disappearance null
+coveredByNewAt {"index":60,"at":1104.9,"newOpacity":1}
+clockFit {"k":1.001,"b":321.19,"points":64}
+  f 18 at=  321.6 o=1
+  f 19 at=  354.9 o=1
+  f 20 at=  388.3 o=1
+  f 21 at=    405 o=0.989
+  f 22 at=  421.5 o=0.952
+  f 23 at=  438.3 o=0.914
+  f 24 at=    455 o=0.877
+  f 25 at=  471.6 o=0.84
+  f 26 at=  488.2 o=0.803
+  f 27 at=    505 o=0.766
+  f 28 at=  538.3 o=0.691
+  f 29 at=  554.9 o=0.654
+  f 30 at=  571.5 o=0.617
+  f 31 at=  588.2 o=0.58
+  f 32 at=  604.9 o=0.543
+  f 33 at=  621.5 o=0.506
+  f 34 at=  638.2 o=0.468
+  f 35 at=  654.9 o=0.431
+  f 36 at=  671.6 o=0.394
+  f 37 at=  688.2 o=0.357
+  f 38 at=  704.9 o=0.319
+  f 39 at=  721.6 o=0.282
+  f 40 at=  738.2 o=0.245
+  f 41 at=    755 o=0.208
+  f 42 at=  788.2 o=0.133
+  f 43 at=  804.9 o=0.096
+  f 44 at=  821.6 o=0.059
+  f 45 at=  838.3 o=0.022
+  f 46 at=  854.9 o=0
+  f 47 at=  888.2 o=0
+  f 48 at=  904.9 o=0
+  f 49 at=  921.6 o=0
+  f 50 at=  938.3 o=0
+  f 51 at=  954.9 o=0
+  f 52 at=  971.6 o=0
+  f 53 at=  988.3 o=0
+  f 54 at= 1004.9 o=0
+  f 55 at= 1021.6 o=0
+  f 56 at= 1038.2 o=0
+  f 57 at= 1054.9 o=0
+  f 58 at= 1071.6 o=0
+  f 59 at= 1088.2 o=0
+  f 60 at= 1104.9 o=0
+  f 61 at= 1121.6 o=0
+  f 62 at= 1138.2 o=0
+  f 63 at= 1154.9 o=0
+  f 64 at= 1171.5 o=0
+  f 65 at= 1188.2 o=0
+  f 66 at= 1204.9 o=0
+  f 67 at= 1221.5 o=0
+  f 68 at= 1238.2 o=0
+  f 69 at= 1254.9 o=0
+  f 70 at= 1271.5 o=0
+  f 71 at= 1288.3 o=0
+  f 72 at= 1304.9 o=0
+  f 73 at= 1321.5 o=0
+  f 74 at= 1338.3 o=0
+  f 75 at= 1354.9 o=0
+  f 76 at= 1371.6 o=0
+  f 77 at= 1388.2 o=0
+  f 78 at= 1404.8 o=0
+  f 79 at= 1421.6 o=0
+  f 80 at= 1438.2 o=0
+  f 81 at= 1454.9 o=0
+
+=== A 旧画面 folio-stage/old ===
+first {"index":18,"at":321.6,"opacity":0.96} last {"index":81,"at":1454.9,"opacity":0}
+crossing {"lastPositive":{"index":74,"at":1338.3,"phase":"play","opacity":0.024},"firstZero":{"index":75,"at":1354.9,"phase":"play","opacity":0}}
+disappearance null
+coveredByNewAt {"index":81,"at":1454.9,"newOpacity":1}
+clockFit {"k":1.001,"b":321.19,"points":64}
+  f 18 at=  321.6 o=0.96
+  f 19 at=  354.9 o=0.96
+  f 20 at=  388.3 o=0.96
+  f 21 at=    405 o=0.96
+  f 22 at=  421.5 o=0.96
+  f 23 at=  438.3 o=0.96
+  f 24 at=    455 o=0.96
+  f 25 at=  471.6 o=0.96
+  f 26 at=  488.2 o=0.96
+  f 27 at=    505 o=0.96
+  f 28 at=  538.3 o=0.936
+  f 29 at=  554.9 o=0.909
+  f 30 at=  571.5 o=0.882
+  f 31 at=  588.2 o=0.856
+  f 32 at=  604.9 o=0.829
+  f 33 at=  621.5 o=0.802
+  f 34 at=  638.2 o=0.775
+  f 35 at=  654.9 o=0.748
+  f 36 at=  671.6 o=0.721
+  f 37 at=  688.2 o=0.695
+  f 38 at=  704.9 o=0.668
+  f 39 at=  721.6 o=0.641
+  f 40 at=  738.2 o=0.614
+  f 41 at=    755 o=0.587
+  f 42 at=  788.2 o=0.534
+  f 43 at=  804.9 o=0.507
+  f 44 at=  821.6 o=0.48
+  f 45 at=  838.3 o=0.454
+  f 46 at=  854.9 o=0.427
+  f 47 at=  888.2 o=0.416
+  f 48 at=  904.9 o=0.413
+  f 49 at=  921.6 o=0.411
+  f 50 at=  938.3 o=0.409
+  f 51 at=  954.9 o=0.406
+  f 52 at=  971.6 o=0.404
+  f 53 at=  988.3 o=0.402
+  f 54 at= 1004.9 o=0.399
+  f 55 at= 1021.6 o=0.397
+  f 56 at= 1038.2 o=0.394
+  f 57 at= 1054.9 o=0.392
+  f 58 at= 1071.6 o=0.39
+  f 59 at= 1088.2 o=0.387
+  f 60 at= 1104.9 o=0.385
+  f 61 at= 1121.6 o=0.383
+  f 62 at= 1138.2 o=0.38
+  f 63 at= 1154.9 o=0.352
+  f 64 at= 1171.5 o=0.322
+  f 65 at= 1188.2 o=0.292
+  f 66 at= 1204.9 o=0.263
+  f 67 at= 1221.5 o=0.233
+  f 68 at= 1238.2 o=0.203
+  f 69 at= 1254.9 o=0.173
+  f 70 at= 1271.5 o=0.144
+  f 71 at= 1288.3 o=0.114
+  f 72 at= 1304.9 o=0.084
+  f 73 at= 1321.5 o=0.054
+  f 74 at= 1338.3 o=0.024
+  f 75 at= 1354.9 o=0
+  f 76 at= 1371.6 o=0
+  f 77 at= 1388.2 o=0
+  f 78 at= 1404.8 o=0
+  f 79 at= 1421.6 o=0
+  f 80 at= 1438.2 o=0
+  f 81 at= 1454.9 o=0
+
+=== B 旧图稿 (cut) ===
+first {"index":7,"at":115.7,"opacity":1} last {"index":26,"at":432.3,"opacity":0.468}
+crossing null
+disappearance {"lastPositive":{"index":26,"at":432.3,"phase":"play","opacity":0.468},"firstZeroAfter":null,"lastObservedFrame":{"index":26,"at":432.3},"note":"之后该层不再有透明度读数（伪层移除或动画被截断）"}
+coveredByNewAt null
+clockFit {"k":1,"b":115.66,"points":20}
+  f  7 at=  115.7 o=1
+  f  8 at=  132.3 o=1
+  f  9 at=    149 o=1
+  f 10 at=  165.6 o=1
+  f 11 at=  182.3 o=1
+  f 12 at=    199 o=0.989
+  f 13 at=  215.7 o=0.952
+  f 14 at=  232.3 o=0.915
+  f 15 at=    249 o=0.877
+  f 16 at=  265.6 o=0.84
+  f 17 at=  282.3 o=0.803
+  f 18 at=    299 o=0.766
+  f 19 at=  315.6 o=0.729
+  f 20 at=  332.3 o=0.691
+  f 21 at=    349 o=0.654
+  f 22 at=  365.6 o=0.617
+  f 23 at=  382.3 o=0.58
+  f 24 at=    399 o=0.543
+  f 25 at=  415.6 o=0.505
+  f 26 at=  432.3 o=0.468
+
+=== B 旧画面 (cut) ===
+first {"index":7,"at":115.7,"opacity":0.96} last {"index":26,"at":432.3,"opacity":0.775}
+crossing null
+disappearance {"lastPositive":{"index":26,"at":432.3,"phase":"play","opacity":0.775},"firstZeroAfter":null,"lastObservedFrame":{"index":26,"at":432.3},"note":"之后该层不再有透明度读数（伪层移除或动画被截断）"}
+coveredByNewAt null
+clockFit {"k":1,"b":115.66,"points":20}
+  f  7 at=  115.7 o=0.96
+  f  8 at=  132.3 o=0.96
+  f  9 at=    149 o=0.96
+  f 10 at=  165.6 o=0.96
+  f 11 at=  182.3 o=0.96
+  f 12 at=    199 o=0.96
+  f 13 at=  215.7 o=0.96
+  f 14 at=  232.3 o=0.96
+  f 15 at=    249 o=0.96
+  f 16 at=  265.6 o=0.96
+  f 17 at=  282.3 o=0.96
+  f 18 at=    299 o=0.96
+  f 19 at=  315.6 o=0.96
+  f 20 at=  332.3 o=0.936
+  f 21 at=    349 o=0.909
+  f 22 at=  365.6 o=0.882
+  f 23 at=  382.3 o=0.855
+  f 24 at=    399 o=0.829
+  f 25 at=  415.6 o=0.802
+  f 26 at=  432.3 o=0.775

@@ -1,0 +1,1646 @@
+{
+  "generatedAt": "2026-12-10T19:38:07.632Z",
+  "environment": {
+    "browser": "Chrome/156.0.8078.129",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36"
+  },
+  "takes": {
+    "full": {
+      "id": "6e590e72-53e6-43fe-bb0d-13697a91aadb",
+      "created": 1796930157718,
+      "direction": {
+        "from": "wall",
+        "to": "index"
+      },
+      "context": {
+        "view": "wall",
+        "plate": "breakwater",
+        "paper": "ivory",
+        "format": "flow",
+        "shared": true,
+        "recipe": "wash",
+        "scroll": {
+          "left": 0,
+          "top": 0
+        }
+      },
+      "result": {
+        "mode": "native",
+        "ended": "finished"
+      },
+      "readings": {
+        "recipe": "wash",
+        "events": [
+          {
+            "phase": "update",
+            "at": 293.9
+          },
+          {
+            "phase": "committed",
+            "at": 313.3
+          },
+          {
+            "phase": "ready",
+            "at": 313.4
+          },
+          {
+            "phase": "finished",
+            "at": 1456.5
+          }
+        ],
+        "playFrames": 64,
+        "allFrames": 87,
+        "motionDuration": 1143.1,
+        "oldStageLifetime": {
+          "start": 321.6,
+          "end": 1454.9,
+          "duration": 1133.3000000000002,
+          "peak": 0.96,
+          "samples": 64
+        },
+        "oldArtLifetime": {
+          "start": 321.6,
+          "end": 1454.9,
+          "duration": 1133.3000000000002,
+          "peak": 1,
+          "samples": 64
+        },
+        "newStageLifetime": {
+          "duration": 1133.3000000000002,
+          "samples": 64
+        },
+        "newArtLifetime": {
+          "duration": 1133.3000000000002,
+          "samples": 64
+        }
+      },
+      "brackets": {
+        "art": {
+          "layer": "folio-art",
+          "label": "旧图稿",
+          "sampleCount": 64,
+          "firstObserved": {
+            "index": 18,
+            "at": 321.6,
+            "opacity": 1
+          },
+          "lastObserved": {
+            "index": 81,
+            "at": 1454.9,
+            "opacity": 0
+          },
+          "peakOpacity": 1,
+          "crossing": {
+            "lastPositive": {
+              "index": 45,
+              "at": 838.3,
+              "phase": "play",
+              "opacity": 0.022
+            },
+            "firstZero": {
+              "index": 46,
+              "at": 854.9,
+              "phase": "play",
+              "opacity": 0
+            }
+          },
+          "disappearance": null,
+          "coveredByNewAt": {
+            "index": 60,
+            "at": 1104.9,
+            "newOpacity": 1
+          },
+          "clockFit": {
+            "k": 1.001,
+            "b": 321.19,
+            "points": 64
+          },
+          "series": [
+            {
+              "index": 18,
+              "at": 321.6,
+              "o": 1
+            },
+            {
+              "index": 19,
+              "at": 354.9,
+              "o": 1
+            },
+            {
+              "index": 20,
+              "at": 388.3,
+              "o": 1
+            },
+            {
+              "index": 21,
+              "at": 405,
+              "o": 0.989
+            },
+            {
+              "index": 22,
+              "at": 421.5,
+              "o": 0.952
+            },
+            {
+              "index": 23,
+              "at": 438.3,
+              "o": 0.914
+            },
+            {
+              "index": 24,
+              "at": 455,
+              "o": 0.877
+            },
+            {
+              "index": 25,
+              "at": 471.6,
+              "o": 0.84
+            },
+            {
+              "index": 26,
+              "at": 488.2,
+              "o": 0.803
+            },
+            {
+              "index": 27,
+              "at": 505,
+              "o": 0.766
+            },
+            {
+              "index": 28,
+              "at": 538.3,
+              "o": 0.691
+            },
+            {
+              "index": 29,
+              "at": 554.9,
+              "o": 0.654
+            },
+            {
+              "index": 30,
+              "at": 571.5,
+              "o": 0.617
+            },
+            {
+              "index": 31,
+              "at": 588.2,
+              "o": 0.58
+            },
+            {
+              "index": 32,
+              "at": 604.9,
+              "o": 0.543
+            },
+            {
+              "index": 33,
+              "at": 621.5,
+              "o": 0.506
+            },
+            {
+              "index": 34,
+              "at": 638.2,
+              "o": 0.468
+            },
+            {
+              "index": 35,
+              "at": 654.9,
+              "o": 0.431
+            },
+            {
+              "index": 36,
+              "at": 671.6,
+              "o": 0.394
+            },
+            {
+              "index": 37,
+              "at": 688.2,
+              "o": 0.357
+            },
+            {
+              "index": 38,
+              "at": 704.9,
+              "o": 0.319
+            },
+            {
+              "index": 39,
+              "at": 721.6,
+              "o": 0.282
+            },
+            {
+              "index": 40,
+              "at": 738.2,
+              "o": 0.245
+            },
+            {
+              "index": 41,
+              "at": 755,
+              "o": 0.208
+            },
+            {
+              "index": 42,
+              "at": 788.2,
+              "o": 0.133
+            },
+            {
+              "index": 43,
+              "at": 804.9,
+              "o": 0.096
+            },
+            {
+              "index": 44,
+              "at": 821.6,
+              "o": 0.059
+            },
+            {
+              "index": 45,
+              "at": 838.3,
+              "o": 0.022
+            },
+            {
+              "index": 46,
+              "at": 854.9,
+              "o": 0
+            },
+            {
+              "index": 47,
+              "at": 888.2,
+              "o": 0
+            },
+            {
+              "index": 48,
+              "at": 904.9,
+              "o": 0
+            },
+            {
+              "index": 49,
+              "at": 921.6,
+              "o": 0
+            },
+            {
+              "index": 50,
+              "at": 938.3,
+              "o": 0
+            },
+            {
+              "index": 51,
+              "at": 954.9,
+              "o": 0
+            },
+            {
+              "index": 52,
+              "at": 971.6,
+              "o": 0
+            },
+            {
+              "index": 53,
+              "at": 988.3,
+              "o": 0
+            },
+            {
+              "index": 54,
+              "at": 1004.9,
+              "o": 0
+            },
+            {
+              "index": 55,
+              "at": 1021.6,
+              "o": 0
+            },
+            {
+              "index": 56,
+              "at": 1038.2,
+              "o": 0
+            },
+            {
+              "index": 57,
+              "at": 1054.9,
+              "o": 0
+            },
+            {
+              "index": 58,
+              "at": 1071.6,
+              "o": 0
+            },
+            {
+              "index": 59,
+              "at": 1088.2,
+              "o": 0
+            },
+            {
+              "index": 60,
+              "at": 1104.9,
+              "o": 0
+            },
+            {
+              "index": 61,
+              "at": 1121.6,
+              "o": 0
+            },
+            {
+              "index": 62,
+              "at": 1138.2,
+              "o": 0
+            },
+            {
+              "index": 63,
+              "at": 1154.9,
+              "o": 0
+            },
+            {
+              "index": 64,
+              "at": 1171.5,
+              "o": 0
+            },
+            {
+              "index": 65,
+              "at": 1188.2,
+              "o": 0
+            },
+            {
+              "index": 66,
+              "at": 1204.9,
+              "o": 0
+            },
+            {
+              "index": 67,
+              "at": 1221.5,
+              "o": 0
+            },
+            {
+              "index": 68,
+              "at": 1238.2,
+              "o": 0
+            },
+            {
+              "index": 69,
+              "at": 1254.9,
+              "o": 0
+            },
+            {
+              "index": 70,
+              "at": 1271.5,
+              "o": 0
+            },
+            {
+              "index": 71,
+              "at": 1288.3,
+              "o": 0
+            },
+            {
+              "index": 72,
+              "at": 1304.9,
+              "o": 0
+            },
+            {
+              "index": 73,
+              "at": 1321.5,
+              "o": 0
+            },
+            {
+              "index": 74,
+              "at": 1338.3,
+              "o": 0
+            },
+            {
+              "index": 75,
+              "at": 1354.9,
+              "o": 0
+            },
+            {
+              "index": 76,
+              "at": 1371.6,
+              "o": 0
+            },
+            {
+              "index": 77,
+              "at": 1388.2,
+              "o": 0
+            },
+            {
+              "index": 78,
+              "at": 1404.8,
+              "o": 0
+            },
+            {
+              "index": 79,
+              "at": 1421.6,
+              "o": 0
+            },
+            {
+              "index": 80,
+              "at": 1438.2,
+              "o": 0
+            },
+            {
+              "index": 81,
+              "at": 1454.9,
+              "o": 0
+            }
+          ]
+        },
+        "page": {
+          "layer": "folio-stage",
+          "label": "整张旧画面",
+          "sampleCount": 64,
+          "firstObserved": {
+            "index": 18,
+            "at": 321.6,
+            "opacity": 0.96
+          },
+          "lastObserved": {
+            "index": 81,
+            "at": 1454.9,
+            "opacity": 0
+          },
+          "peakOpacity": 0.96,
+          "crossing": {
+            "lastPositive": {
+              "index": 74,
+              "at": 1338.3,
+              "phase": "play",
+              "opacity": 0.024
+            },
+            "firstZero": {
+              "index": 75,
+              "at": 1354.9,
+              "phase": "play",
+              "opacity": 0
+            }
+          },
+          "disappearance": null,
+          "coveredByNewAt": {
+            "index": 81,
+            "at": 1454.9,
+            "newOpacity": 1
+          },
+          "clockFit": {
+            "k": 1.001,
+            "b": 321.19,
+            "points": 64
+          },
+          "series": [
+            {
+              "index": 18,
+              "at": 321.6,
+              "o": 0.96
+            },
+            {
+              "index": 19,
+              "at": 354.9,
+              "o": 0.96
+            },
+            {
+              "index": 20,
+              "at": 388.3,
+              "o": 0.96
+            },
+            {
+              "index": 21,
+              "at": 405,
+              "o": 0.96
+            },
+            {
+              "index": 22,
+              "at": 421.5,
+              "o": 0.96
+            },
+            {
+              "index": 23,
+              "at": 438.3,
+              "o": 0.96
+            },
+            {
+              "index": 24,
+              "at": 455,
+              "o": 0.96
+            },
+            {
+              "index": 25,
+              "at": 471.6,
+              "o": 0.96
+            },
+            {
+              "index": 26,
+              "at": 488.2,
+              "o": 0.96
+            },
+            {
+              "index": 27,
+              "at": 505,
+              "o": 0.96
+            },
+            {
+              "index": 28,
+              "at": 538.3,
+              "o": 0.936
+            },
+            {
+              "index": 29,
+              "at": 554.9,
+              "o": 0.909
+            },
+            {
+              "index": 30,
+              "at": 571.5,
+              "o": 0.882
+            },
+            {
+              "index": 31,
+              "at": 588.2,
+              "o": 0.856
+            },
+            {
+              "index": 32,
+              "at": 604.9,
+              "o": 0.829
+            },
+            {
+              "index": 33,
+              "at": 621.5,
+              "o": 0.802
+            },
+            {
+              "index": 34,
+              "at": 638.2,
+              "o": 0.775
+            },
+            {
+              "index": 35,
+              "at": 654.9,
+              "o": 0.748
+            },
+            {
+              "index": 36,
+              "at": 671.6,
+              "o": 0.721
+            },
+            {
+              "index": 37,
+              "at": 688.2,
+              "o": 0.695
+            },
+            {
+              "index": 38,
+              "at": 704.9,
+              "o": 0.668
+            },
+            {
+              "index": 39,
+              "at": 721.6,
+              "o": 0.641
+            },
+            {
+              "index": 40,
+              "at": 738.2,
+              "o": 0.614
+            },
+            {
+              "index": 41,
+              "at": 755,
+              "o": 0.587
+            },
+            {
+              "index": 42,
+              "at": 788.2,
+              "o": 0.534
+            },
+            {
+              "index": 43,
+              "at": 804.9,
+              "o": 0.507
+            },
+            {
+              "index": 44,
+              "at": 821.6,
+              "o": 0.48
+            },
+            {
+              "index": 45,
+              "at": 838.3,
+              "o": 0.454
+            },
+            {
+              "index": 46,
+              "at": 854.9,
+              "o": 0.427
+            },
+            {
+              "index": 47,
+              "at": 888.2,
+              "o": 0.416
+            },
+            {
+              "index": 48,
+              "at": 904.9,
+              "o": 0.413
+            },
+            {
+              "index": 49,
+              "at": 921.6,
+              "o": 0.411
+            },
+            {
+              "index": 50,
+              "at": 938.3,
+              "o": 0.409
+            },
+            {
+              "index": 51,
+              "at": 954.9,
+              "o": 0.406
+            },
+            {
+              "index": 52,
+              "at": 971.6,
+              "o": 0.404
+            },
+            {
+              "index": 53,
+              "at": 988.3,
+              "o": 0.402
+            },
+            {
+              "index": 54,
+              "at": 1004.9,
+              "o": 0.399
+            },
+            {
+              "index": 55,
+              "at": 1021.6,
+              "o": 0.397
+            },
+            {
+              "index": 56,
+              "at": 1038.2,
+              "o": 0.394
+            },
+            {
+              "index": 57,
+              "at": 1054.9,
+              "o": 0.392
+            },
+            {
+              "index": 58,
+              "at": 1071.6,
+              "o": 0.39
+            },
+            {
+              "index": 59,
+              "at": 1088.2,
+              "o": 0.387
+            },
+            {
+              "index": 60,
+              "at": 1104.9,
+              "o": 0.385
+            },
+            {
+              "index": 61,
+              "at": 1121.6,
+              "o": 0.383
+            },
+            {
+              "index": 62,
+              "at": 1138.2,
+              "o": 0.38
+            },
+            {
+              "index": 63,
+              "at": 1154.9,
+              "o": 0.352
+            },
+            {
+              "index": 64,
+              "at": 1171.5,
+              "o": 0.322
+            },
+            {
+              "index": 65,
+              "at": 1188.2,
+              "o": 0.292
+            },
+            {
+              "index": 66,
+              "at": 1204.9,
+              "o": 0.263
+            },
+            {
+              "index": 67,
+              "at": 1221.5,
+              "o": 0.233
+            },
+            {
+              "index": 68,
+              "at": 1238.2,
+              "o": 0.203
+            },
+            {
+              "index": 69,
+              "at": 1254.9,
+              "o": 0.173
+            },
+            {
+              "index": 70,
+              "at": 1271.5,
+              "o": 0.144
+            },
+            {
+              "index": 71,
+              "at": 1288.3,
+              "o": 0.114
+            },
+            {
+              "index": 72,
+              "at": 1304.9,
+              "o": 0.084
+            },
+            {
+              "index": 73,
+              "at": 1321.5,
+              "o": 0.054
+            },
+            {
+              "index": 74,
+              "at": 1338.3,
+              "o": 0.024
+            },
+            {
+              "index": 75,
+              "at": 1354.9,
+              "o": 0
+            },
+            {
+              "index": 76,
+              "at": 1371.6,
+              "o": 0
+            },
+            {
+              "index": 77,
+              "at": 1388.2,
+              "o": 0
+            },
+            {
+              "index": 78,
+              "at": 1404.8,
+              "o": 0
+            },
+            {
+              "index": 79,
+              "at": 1421.6,
+              "o": 0
+            },
+            {
+              "index": 80,
+              "at": 1438.2,
+              "o": 0
+            },
+            {
+              "index": 81,
+              "at": 1454.9,
+              "o": 0
+            }
+          ]
+        }
+      },
+      "images": {
+        "before": {
+          "key": "before",
+          "at": 39.8,
+          "observedThrough": 274.4,
+          "layout": {
+            "plate": "breakwater",
+            "view": "wall",
+            "viewBox": {
+              "x": 70,
+              "y": 345.84,
+              "width": 1160,
+              "height": 459
+            },
+            "art": {
+              "x": 84,
+              "y": 359.84,
+              "width": 273.25,
+              "height": 153
+            },
+            "visibleArt": {
+              "x": 84,
+              "y": 359.84,
+              "width": 273.25,
+              "height": 153
+            },
+            "caption": {
+              "x": 94,
+              "y": 519.84,
+              "width": 231.48,
+              "height": 19.88
+            },
+            "visibleCaption": {
+              "x": 94,
+              "y": 519.84,
+              "width": 231.48,
+              "height": 19.88
+            },
+            "titleForeground": "rgb(24, 45, 52)",
+            "titleBackground": "rgb(248, 246, 237)",
+            "fontSize": 14.4,
+            "fit": "cover",
+            "position": "50% 50%",
+            "intrinsic": {
+              "width": 720,
+              "height": 480
+            },
+            "window": {
+              "width": 1300,
+              "height": 900,
+              "scale": 1,
+              "visualScale": 1,
+              "visualTop": 0,
+              "visualLeft": 0
+            },
+            "scroll": {
+              "x": 0,
+              "y": 0
+            },
+            "format": "flow",
+            "paper": "ivory"
+          },
+          "media": {
+            "url": "/media/771c4667230ceeec07e245379338822081b4b77605061ac75ca6926a1cac2ceb.png",
+            "digest": "771c4667230ceeec07e245379338822081b4b77605061ac75ca6926a1cac2ceb",
+            "width": 1300,
+            "height": 900,
+            "bytes": 625556,
+            "requestedAt": 1796930157770,
+            "completedAt": 1796930157985
+          },
+          "error": null
+        },
+        "middle": {
+          "key": "middle",
+          "at": 786.1,
+          "observedThrough": 1024.9,
+          "layout": {
+            "plate": "breakwater",
+            "view": "index",
+            "viewBox": {
+              "x": 70,
+              "y": 345.84,
+              "width": 1160,
+              "height": 459
+            },
+            "art": {
+              "x": 84,
+              "y": 359.84,
+              "width": 76,
+              "height": 62
+            },
+            "visibleArt": {
+              "x": 84,
+              "y": 359.84,
+              "width": 76,
+              "height": 62
+            },
+            "caption": {
+              "x": 171,
+              "y": 371.52,
+              "width": 624.52,
+              "height": 19.88
+            },
+            "visibleCaption": {
+              "x": 171,
+              "y": 371.52,
+              "width": 624.52,
+              "height": 19.88
+            },
+            "titleForeground": "rgb(24, 45, 52)",
+            "titleBackground": "rgb(248, 246, 237)",
+            "fontSize": 14.4,
+            "fit": "contain",
+            "position": "50% 50%",
+            "intrinsic": {
+              "width": 720,
+              "height": 480
+            },
+            "window": {
+              "width": 1300,
+              "height": 900,
+              "scale": 1,
+              "visualScale": 1,
+              "visualTop": 0,
+              "visualLeft": 0
+            },
+            "scroll": {
+              "x": 0,
+              "y": 0
+            },
+            "format": "flow",
+            "paper": "ivory"
+          },
+          "media": {
+            "url": "/media/561fe702cf1dc1fc48f882b159f4d83c8e6274aec8b382bc70c12fcf977bbd79.png",
+            "digest": "561fe702cf1dc1fc48f882b159f4d83c8e6274aec8b382bc70c12fcf977bbd79",
+            "width": 1300,
+            "height": 900,
+            "bytes": 460114,
+            "requestedAt": 1796930158511,
+            "completedAt": 1796930158740
+          },
+          "error": null
+        },
+        "after": {
+          "key": "after",
+          "at": 1489,
+          "observedThrough": 1554,
+          "layout": {
+            "plate": "breakwater",
+            "view": "index",
+            "viewBox": {
+              "x": 70,
+              "y": 345.84,
+              "width": 1160,
+              "height": 459
+            },
+            "art": {
+              "x": 84,
+              "y": 359.84,
+              "width": 76,
+              "height": 62
+            },
+            "visibleArt": {
+              "x": 84,
+              "y": 359.84,
+              "width": 76,
+              "height": 62
+            },
+            "caption": {
+              "x": 171,
+              "y": 371.52,
+              "width": 624.52,
+              "height": 19.88
+            },
+            "visibleCaption": {
+              "x": 171,
+              "y": 371.52,
+              "width": 624.52,
+              "height": 19.88
+            },
+            "titleForeground": "rgb(24, 45, 52)",
+            "titleBackground": "rgb(248, 246, 237)",
+            "fontSize": 14.4,
+            "fit": "contain",
+            "position": "50% 50%",
+            "intrinsic": {
+              "width": 720,
+              "height": 480
+            },
+            "window": {
+              "width": 1300,
+              "height": 900,
+              "scale": 1,
+              "visualScale": 1,
+              "visualTop": 0,
+              "visualLeft": 0
+            },
+            "scroll": {
+              "x": 0,
+              "y": 0
+            },
+            "format": "flow",
+            "paper": "ivory"
+          },
+          "media": {
+            "url": "/media/271691fa842abbcb5b67982efad4ca530e4a1605f4e48812c0b853cc6b558251.png",
+            "digest": "271691fa842abbcb5b67982efad4ca530e4a1605f4e48812c0b853cc6b558251",
+            "width": 1300,
+            "height": 900,
+            "bytes": 69847,
+            "requestedAt": 1796930159209,
+            "completedAt": 1796930159270
+          },
+          "error": null
+        }
+      }
+    },
+    "cut": {
+      "id": "00caf4b4-1bd5-4736-8d35-e14fcbe0cc13",
+      "created": 1796930159757,
+      "direction": {
+        "from": "index",
+        "to": "wall"
+      },
+      "context": {
+        "view": "index",
+        "plate": "breakwater",
+        "paper": "ivory",
+        "format": "flow",
+        "shared": true,
+        "recipe": "wash",
+        "scroll": {
+          "left": 0,
+          "top": 0
+        }
+      },
+      "result": {
+        "mode": "native",
+        "ended": "finished"
+      },
+      "readings": {
+        "recipe": "wash",
+        "events": [
+          {
+            "phase": "update",
+            "at": 102.2
+          },
+          {
+            "phase": "committed",
+            "at": 110.3
+          },
+          {
+            "phase": "ready",
+            "at": 110.3
+          },
+          {
+            "phase": "finished",
+            "at": 447.1
+          }
+        ],
+        "playFrames": 20,
+        "allFrames": 40,
+        "motionDuration": 336.8,
+        "oldStageLifetime": {
+          "start": 115.7,
+          "end": 432.3,
+          "duration": 316.6,
+          "peak": 0.96,
+          "samples": 20
+        },
+        "oldArtLifetime": {
+          "start": 115.7,
+          "end": 432.3,
+          "duration": 316.6,
+          "peak": 1,
+          "samples": 20
+        },
+        "newStageLifetime": {
+          "duration": 316.6,
+          "samples": 20
+        },
+        "newArtLifetime": {
+          "duration": 316.6,
+          "samples": 20
+        }
+      },
+      "brackets": {
+        "art": {
+          "layer": "folio-art",
+          "label": "旧图稿",
+          "sampleCount": 20,
+          "firstObserved": {
+            "index": 7,
+            "at": 115.7,
+            "opacity": 1
+          },
+          "lastObserved": {
+            "index": 26,
+            "at": 432.3,
+            "opacity": 0.468
+          },
+          "peakOpacity": 1,
+          "crossing": null,
+          "disappearance": {
+            "lastPositive": {
+              "index": 26,
+              "at": 432.3,
+              "phase": "play",
+              "opacity": 0.468
+            },
+            "firstZeroAfter": null,
+            "lastObservedFrame": {
+              "index": 26,
+              "at": 432.3
+            },
+            "note": "之后该层不再有透明度读数（伪层移除或动画被截断）"
+          },
+          "coveredByNewAt": null,
+          "clockFit": {
+            "k": 1,
+            "b": 115.66,
+            "points": 20
+          },
+          "series": [
+            {
+              "index": 7,
+              "at": 115.7,
+              "o": 1
+            },
+            {
+              "index": 8,
+              "at": 132.3,
+              "o": 1
+            },
+            {
+              "index": 9,
+              "at": 149,
+              "o": 1
+            },
+            {
+              "index": 10,
+              "at": 165.6,
+              "o": 1
+            },
+            {
+              "index": 11,
+              "at": 182.3,
+              "o": 1
+            },
+            {
+              "index": 12,
+              "at": 199,
+              "o": 0.989
+            },
+            {
+              "index": 13,
+              "at": 215.7,
+              "o": 0.952
+            },
+            {
+              "index": 14,
+              "at": 232.3,
+              "o": 0.915
+            },
+            {
+              "index": 15,
+              "at": 249,
+              "o": 0.877
+            },
+            {
+              "index": 16,
+              "at": 265.6,
+              "o": 0.84
+            },
+            {
+              "index": 17,
+              "at": 282.3,
+              "o": 0.803
+            },
+            {
+              "index": 18,
+              "at": 299,
+              "o": 0.766
+            },
+            {
+              "index": 19,
+              "at": 315.6,
+              "o": 0.729
+            },
+            {
+              "index": 20,
+              "at": 332.3,
+              "o": 0.691
+            },
+            {
+              "index": 21,
+              "at": 349,
+              "o": 0.654
+            },
+            {
+              "index": 22,
+              "at": 365.6,
+              "o": 0.617
+            },
+            {
+              "index": 23,
+              "at": 382.3,
+              "o": 0.58
+            },
+            {
+              "index": 24,
+              "at": 399,
+              "o": 0.543
+            },
+            {
+              "index": 25,
+              "at": 415.6,
+              "o": 0.505
+            },
+            {
+              "index": 26,
+              "at": 432.3,
+              "o": 0.468
+            }
+          ]
+        },
+        "page": {
+          "layer": "folio-stage",
+          "label": "整张旧画面",
+          "sampleCount": 20,
+          "firstObserved": {
+            "index": 7,
+            "at": 115.7,
+            "opacity": 0.96
+          },
+          "lastObserved": {
+            "index": 26,
+            "at": 432.3,
+            "opacity": 0.775
+          },
+          "peakOpacity": 0.96,
+          "crossing": null,
+          "disappearance": {
+            "lastPositive": {
+              "index": 26,
+              "at": 432.3,
+              "phase": "play",
+              "opacity": 0.775
+            },
+            "firstZeroAfter": null,
+            "lastObservedFrame": {
+              "index": 26,
+              "at": 432.3
+            },
+            "note": "之后该层不再有透明度读数（伪层移除或动画被截断）"
+          },
+          "coveredByNewAt": null,
+          "clockFit": {
+            "k": 1,
+            "b": 115.66,
+            "points": 20
+          },
+          "series": [
+            {
+              "index": 7,
+              "at": 115.7,
+              "o": 0.96
+            },
+            {
+              "index": 8,
+              "at": 132.3,
+              "o": 0.96
+            },
+            {
+              "index": 9,
+              "at": 149,
+              "o": 0.96
+            },
+            {
+              "index": 10,
+              "at": 165.6,
+              "o": 0.96
+            },
+            {
+              "index": 11,
+              "at": 182.3,
+              "o": 0.96
+            },
+            {
+              "index": 12,
+              "at": 199,
+              "o": 0.96
+            },
+            {
+              "index": 13,
+              "at": 215.7,
+              "o": 0.96
+            },
+            {
+              "index": 14,
+              "at": 232.3,
+              "o": 0.96
+            },
+            {
+              "index": 15,
+              "at": 249,
+              "o": 0.96
+            },
+            {
+              "index": 16,
+              "at": 265.6,
+              "o": 0.96
+            },
+            {
+              "index": 17,
+              "at": 282.3,
+              "o": 0.96
+            },
+            {
+              "index": 18,
+              "at": 299,
+              "o": 0.96
+            },
+            {
+              "index": 19,
+              "at": 315.6,
+              "o": 0.96
+            },
+            {
+              "index": 20,
+              "at": 332.3,
+              "o": 0.936
+            },
+            {
+              "index": 21,
+              "at": 349,
+              "o": 0.909
+            },
+            {
+              "index": 22,
+              "at": 365.6,
+              "o": 0.882
+            },
+            {
+              "index": 23,
+              "at": 382.3,
+              "o": 0.855
+            },
+            {
+              "index": 24,
+              "at": 399,
+              "o": 0.829
+            },
+            {
+              "index": 25,
+              "at": 415.6,
+              "o": 0.802
+            },
+            {
+              "index": 26,
+              "at": 432.3,
+              "o": 0.775
+            }
+          ]
+        }
+      },
+      "images": {
+        "before": {
+          "key": "before",
+          "at": 33,
+          "observedThrough": 96.7,
+          "layout": {
+            "plate": "breakwater",
+            "view": "index",
+            "viewBox": {
+              "x": 70,
+              "y": 345.84,
+              "width": 1160,
+              "height": 459
+            },
+            "art": {
+              "x": 84,
+              "y": 359.84,
+              "width": 76,
+              "height": 62
+            },
+            "visibleArt": {
+              "x": 84,
+              "y": 359.84,
+              "width": 76,
+              "height": 62
+            },
+            "caption": {
+              "x": 171,
+              "y": 371.52,
+              "width": 624.52,
+              "height": 19.88
+            },
+            "visibleCaption": {
+              "x": 171,
+              "y": 371.52,
+              "width": 624.52,
+              "height": 19.88
+            },
+            "titleForeground": "rgb(24, 45, 52)",
+            "titleBackground": "rgb(248, 246, 237)",
+            "fontSize": 14.4,
+            "fit": "contain",
+            "position": "50% 50%",
+            "intrinsic": {
+              "width": 720,
+              "height": 480
+            },
+            "window": {
+              "width": 1300,
+              "height": 900,
+              "scale": 1,
+              "visualScale": 1,
+              "visualTop": 0,
+              "visualLeft": 0
+            },
+            "scroll": {
+              "x": 0,
+              "y": 0
+            },
+            "format": "flow",
+            "paper": "ivory"
+          },
+          "media": {
+            "url": "/media/62132917f0689dc6ee46fedf6e33918d6414785448dfb4dfb68662087791787e.png",
+            "digest": "62132917f0689dc6ee46fedf6e33918d6414785448dfb4dfb68662087791787e",
+            "width": 1300,
+            "height": 900,
+            "bytes": 69968,
+            "requestedAt": 1796930159792,
+            "completedAt": 1796930159850
+          },
+          "error": null
+        },
+        "after": {
+          "key": "after",
+          "at": 466.3,
+          "observedThrough": 660.9,
+          "layout": {
+            "plate": "breakwater",
+            "view": "wall",
+            "viewBox": {
+              "x": 70,
+              "y": 345.84,
+              "width": 1160,
+              "height": 459
+            },
+            "art": {
+              "x": 84,
+              "y": 359.84,
+              "width": 273.25,
+              "height": 153
+            },
+            "visibleArt": {
+              "x": 84,
+              "y": 359.84,
+              "width": 273.25,
+              "height": 153
+            },
+            "caption": {
+              "x": 94,
+              "y": 519.84,
+              "width": 231.48,
+              "height": 19.88
+            },
+            "visibleCaption": {
+              "x": 94,
+              "y": 519.84,
+              "width": 231.48,
+              "height": 19.88
+            },
+            "titleForeground": "rgb(24, 45, 52)",
+            "titleBackground": "rgb(248, 246, 237)",
+            "fontSize": 14.4,
+            "fit": "cover",
+            "position": "50% 50%",
+            "intrinsic": {
+              "width": 720,
+              "height": 480
+            },
+            "window": {
+              "width": 1300,
+              "height": 900,
+              "scale": 1,
+              "visualScale": 1,
+              "visualTop": 0,
+              "visualLeft": 0
+            },
+            "scroll": {
+              "x": 0,
+              "y": 0
+            },
+            "format": "flow",
+            "paper": "ivory"
+          },
+          "media": {
+            "url": "/media/3c470c6506b278f6d5a8f761fbd3586124f6a6ae7295d06c45b9c902edb6c99d.png",
+            "digest": "3c470c6506b278f6d5a8f761fbd3586124f6a6ae7295d06c45b9c902edb6c99d",
+            "width": 1300,
+            "height": 900,
+            "bytes": 625435,
+            "requestedAt": 1796930160224,
+            "completedAt": 1796930160410
+          },
+          "error": null
+        }
+      }
+    }
+  },
+  "imageMetrics": [
+    {
+      "name": "A-before(app)",
+      "file": "/workspace/audit/evidence/media/771c4667230ceeec07e245379338822081b4b77605061ac75ca6926a1cac2ceb.png",
+      "hash": "771c4667230ceeec07e245379338822081b4b77605061ac75ca6926a1cac2ceb",
+      "bytes": 625556,
+      "width": 1300,
+      "height": 900,
+      "grayMean": 195.92,
+      "grayStdev": 74.315
+    },
+    {
+      "name": "A-middle(app)",
+      "file": "/workspace/audit/evidence/media/561fe702cf1dc1fc48f882b159f4d83c8e6274aec8b382bc70c12fcf977bbd79.png",
+      "hash": "561fe702cf1dc1fc48f882b159f4d83c8e6274aec8b382bc70c12fcf977bbd79",
+      "bytes": 460114,
+      "width": 1300,
+      "height": 900,
+      "grayMean": 224.323,
+      "grayStdev": 32.244
+    },
+    {
+      "name": "A-after(app)",
+      "file": "/workspace/audit/evidence/media/271691fa842abbcb5b67982efad4ca530e4a1605f4e48812c0b853cc6b558251.png",
+      "hash": "271691fa842abbcb5b67982efad4ca530e4a1605f4e48812c0b853cc6b558251",
+      "bytes": 69847,
+      "width": 1300,
+      "height": 900,
+      "grayMean": 238.261,
+      "grayStdev": 30.118
+    },
+    {
+      "name": "A-direct-01-res680",
+      "file": "/workspace/audit/evidence/direct/01-residue-680.png",
+      "hash": "9916a85b28116da2b63bde4439487ee017c156bac591c74a95cbe5e1f6904a72",
+      "bytes": 451441,
+      "width": 1300,
+      "height": 900,
+      "grayMean": 224.238,
+      "grayStdev": 32.931
+    },
+    {
+      "name": "A-direct-02-res800",
+      "file": "/workspace/audit/evidence/direct/02-residue-800.png",
+      "hash": "250639e1755afe21bd672777bc346336c8975349ee7693abe4e53f7b45660f50",
+      "bytes": 248769,
+      "width": 1300,
+      "height": 900,
+      "grayMean": 236.925,
+      "grayStdev": 27.977
+    },
+    {
+      "name": "A-direct-03-res930",
+      "file": "/workspace/audit/evidence/direct/03-residue-930.png",
+      "hash": "271691fa842abbcb5b67982efad4ca530e4a1605f4e48812c0b853cc6b558251",
+      "bytes": 69847,
+      "width": 1300,
+      "height": 900,
+      "grayMean": 238.261,
+      "grayStdev": 30.118
+    },
+    {
+      "name": "A-direct-04-cleanDone",
+      "file": "/workspace/audit/evidence/direct/04-clean-final-after-done.png",
+      "hash": "01025cf465934ab7e7eeb01c077401f488067ed346b7da49af9e86ba3457741b",
+      "bytes": 69959,
+      "width": 1300,
+      "height": 900,
+      "grayMean": 238.262,
+      "grayStdev": 30.118
+    },
+    {
+      "name": "B-before(app)",
+      "file": "/workspace/audit/evidence/media/62132917f0689dc6ee46fedf6e33918d6414785448dfb4dfb68662087791787e.png",
+      "hash": "62132917f0689dc6ee46fedf6e33918d6414785448dfb4dfb68662087791787e",
+      "bytes": 69968,
+      "width": 1300,
+      "height": 900,
+      "grayMean": 238.261,
+      "grayStdev": 30.118
+    },
+    {
+      "name": "B-after(app)",
+      "file": "/workspace/audit/evidence/media/3c470c6506b278f6d5a8f761fbd3586124f6a6ae7295d06c45b9c902edb6c99d.png",
+      "hash": "3c470c6506b278f6d5a8f761fbd3586124f6a6ae7295d06c45b9c902edb6c99d",
+      "bytes": 625435,
+      "width": 1300,
+      "height": 900,
+      "grayMean": 195.916,
+      "grayStdev": 74.313
+    },
+    {
+      "name": "B-direct-05-skip",
+      "file": "/workspace/audit/evidence/direct/05-cut-at-skip.png",
+      "hash": "3c470c6506b278f6d5a8f761fbd3586124f6a6ae7295d06c45b9c902edb6c99d",
+      "bytes": 625435,
+      "width": 1300,
+      "height": 900,
+      "grayMean": 195.916,
+      "grayStdev": 74.313
+    },
+    {
+      "name": "B-direct-06-final",
+      "file": "/workspace/audit/evidence/direct/06-cut-final.png",
+      "hash": "ebc19c7a878a01b108ab9024cb8918c9fedb9701fd63c252989c9434c78d516a",
+      "bytes": 625643,
+      "width": 1300,
+      "height": 900,
+      "grayMean": 195.921,
+      "grayStdev": 74.315
+    }
+  ],
+  "keyDiffs": {
+    "A-direct-01-res680 ~ A-after(app)": 15.61,
+    "A-direct-02-res800 ~ A-after(app)": 2.258,
+    "A-middle(app) ~ A-after(app)": 17.926,
+    "A-direct-03-res930 ~ A-after(app)": 0,
+    "A-direct-04-cleanDone ~ A-after(app)": 0.01,
+    "A-direct-01-res680 ~ A-before(app)": 27.941,
+    "A-direct-02-res800 ~ A-before(app)": 40.835,
+    "A-middle(app) ~ A-before(app)": 26.954,
+    "B-direct-05-skip ~ B-after(app)": 0,
+    "B-direct-06-final ~ B-after(app)": 0.019,
+    "B-before(app) ~ B-after(app)": 42.728
+  }
+}
